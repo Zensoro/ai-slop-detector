@@ -1,6 +1,6 @@
 # 🛡️ AI-Slop Weekly Digest — `Zensoro/ai-slop-detector`
 
-_Window: last 7 days · generated 2026-11-23 18:21 UTC_
+_Window: last 7 days · generated 2026-11-30 19:25 UTC_
 
 - **Flagged this week:** 0
   - Issues: 0 · PRs: 0
